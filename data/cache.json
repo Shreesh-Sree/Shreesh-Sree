@@ -1458,11 +1458,11 @@
   ],
   [
    "2026-11-29",
-   5
+   16
   ]
  ],
- "commits_ytd": 2118,
- "contrib_total": 3011,
+ "commits_ytd": 2121,
+ "contrib_total": 3022,
  "contributed_to": 34,
  "created_at": "2024-12-19T05:52:32Z",
  "featured": {
@@ -1484,7 +1484,7 @@
    "forks": 0,
    "lang": "Go",
    "license": "NOASSERTION",
-   "pushed": "2026-11-28T05:28:21Z",
+   "pushed": "2026-11-29T14:20:02Z",
    "stars": 1
   },
   "stjosephsplacements/AetherCode-Execution-Engine": {
@@ -1499,27 +1499,27 @@
  "languages": [
   [
    "Python",
-   0.7854421409555394
+   0.7840503690445102
   ],
   [
    "TypeScript",
-   0.095809705012127
+   0.09699135798204626
   ],
   [
    "Go",
-   0.041488208517547046
+   0.0410804795948727
   ],
   [
    "PLpgSQL",
-   0.02989463561309188
+   0.03059328040903013
   ],
   [
    "C",
-   0.015944398421585165
+   0.01591720006734285
   ],
   [
    "JavaScript",
-   0.010977542671215229
+   0.010958816903933999
   ]
  ],
  "prs": [
@@ -1573,7 +1573,7 @@
    "url": "https://github.com/capitalone/datacompy/pull/598"
   }
  ],
- "prs_merged": 273,
+ "prs_merged": 281,
  "repos": 56,
  "stars": 5,
  "upstream_total": 38
