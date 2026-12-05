@@ -6,7 +6,7 @@
   <img src="./assets/header-dark.svg" alt="Shreesh: backend, distributed systems, LLM inference, security research" width="100%">
 </picture>
 
-<a href="https://shreesh-sree.dev"><code>[ portfolio ]</code></a> <a href="https://linkedin.com/in/sree-santh"><code>[ linkedin ]</code></a> <a href="https://x.com/shreesh_algoqx"><code>[ x ]</code></a> <a href="https://algoqx.tech"><code>[ algoqx ]</code></a> <a href="https://codolio.com/profile/shreesh-22"><code>[ codolio ]</code></a> <a href="mailto:shreesh.exe22@gmail.com"><code>[ mail ]</code></a>
+<a href="https://shreesh.algoqx.tech"><code>[ portfolio ]</code></a> <a href="https://linkedin.com/in/sree-santh"><code>[ linkedin ]</code></a> <a href="https://x.com/shreesh_algoqx"><code>[ x ]</code></a> <a href="https://algoqx.tech"><code>[ algoqx ]</code></a> <a href="https://codolio.com/profile/shreesh-22"><code>[ codolio ]</code></a> <a href="mailto:shreesh.exe22@gmail.com"><code>[ mail ]</code></a>
 
 </div>
 
