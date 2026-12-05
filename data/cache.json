@@ -1458,11 +1458,11 @@
   ],
   [
    "2026-12-05",
-   11
+   13
   ]
  ],
- "commits_ytd": 2351,
- "contrib_total": 3263,
+ "commits_ytd": 2352,
+ "contrib_total": 3265,
  "contributed_to": 34,
  "created_at": "2024-12-19T05:52:32Z",
  "featured": {
@@ -1477,7 +1477,7 @@
    "forks": 0,
    "lang": null,
    "license": "MIT",
-   "pushed": "2026-12-04T19:26:56Z",
+   "pushed": "2026-12-05T17:19:04Z",
    "stars": 0
   },
   "stjosephsplacements/AetherCode": {
@@ -1485,7 +1485,7 @@
    "lang": "Go",
    "license": "NOASSERTION",
    "pushed": "2026-12-01T23:28:35Z",
-   "stars": 1
+   "stars": 2
   },
   "stjosephsplacements/AetherCode-Execution-Engine": {
    "forks": 9,
@@ -1499,34 +1499,34 @@
  "languages": [
   [
    "Python",
-   0.7832149091958274
+   0.7830952186262301
   ],
   [
    "TypeScript",
-   0.09750260300604115
+   0.09765128120783667
   ],
   [
    "Go",
-   0.041042202334382986
+   0.041035930282463065
   ],
   [
    "PLpgSQL",
-   0.03056068115465775
+   0.030556010884350414
   ],
   [
    "C",
-   0.015900239190740083
+   0.01589780932294374
   ],
   [
    "JavaScript",
-   0.010951927401530009
+   0.010952302590837511
   ]
  ],
  "prs": [
   {
    "created": "2026-09-19T17:02:42Z",
    "key": "ggml-org/llama.cpp#29143",
-   "state": "open",
+   "state": "merged",
    "title": "feat(qwen35): support d2t draft-vocabulary trim for MTP speculative decoding",
    "url": "https://github.com/ggml-org/llama.cpp/pull/29143"
   },
@@ -1543,6 +1543,13 @@
    "state": "open",
    "title": "net: document default resolver on macOS and Windows",
    "url": "https://github.com/golang/go/pull/81613"
+  },
+  {
+   "created": "2026-12-05T17:29:48Z",
+   "key": "ggml-org/llama.cpp#33822",
+   "state": "open",
+   "title": "llama : avoid initializing an unused CUDA device during memory fitting",
+   "url": "https://github.com/ggml-org/llama.cpp/pull/33822"
   },
   {
    "created": "2026-11-17T17:53:26Z",
@@ -1564,17 +1571,10 @@
    "state": "merged",
    "title": "Initialize HTTP options before adding headers",
    "url": "https://github.com/apple/pkl-go/pull/285"
-  },
-  {
-   "created": "2026-11-03T11:50:07Z",
-   "key": "capitalone/datacompy#598",
-   "state": "merged",
-   "title": "Fix NumPy scalar values in report JSON exports",
-   "url": "https://github.com/capitalone/datacompy/pull/598"
   }
  ],
- "prs_merged": 282,
+ "prs_merged": 283,
  "repos": 57,
  "stars": 5,
- "upstream_total": 38
+ "upstream_total": 39
 }
