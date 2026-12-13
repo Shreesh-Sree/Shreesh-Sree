@@ -1,10 +1,6 @@
 {
  "calendar": [
   [
-   "2025-12-13",
-   0
-  ],
-  [
    "2025-12-14",
    0
   ],
@@ -1458,12 +1454,16 @@
   ],
   [
    "2026-12-12",
-   10
+   61
+  ],
+  [
+   "2026-12-13",
+   0
   ]
  ],
- "commits_ytd": 2464,
- "contrib_total": 3383,
- "contributed_to": 34,
+ "commits_ytd": 1323,
+ "contrib_total": 3434,
+ "contributed_to": 33,
  "created_at": "2024-12-19T05:52:32Z",
  "featured": {
   "Shreesh-Sree/LearnHouse-StJosephs": {
@@ -1480,46 +1480,39 @@
    "pushed": "2026-12-07T17:55:38Z",
    "stars": 0
   },
-  "stjosephsplacements/AetherCode": {
-   "forks": 0,
-   "lang": "Go",
-   "license": "NOASSERTION",
-   "pushed": "2026-12-12T09:29:25Z",
-   "stars": 2
-  },
   "stjosephsplacements/AetherCode-Execution-Engine": {
-   "forks": 8,
+   "forks": 9,
    "lang": "Rust",
    "license": "Apache-2.0",
-   "pushed": "2026-12-12T09:30:14Z",
-   "stars": 25
+   "pushed": "2026-12-12T13:55:07Z",
+   "stars": 26
   }
  },
- "followers": 30,
+ "followers": 31,
  "languages": [
   [
    "Python",
-   0.7759705113961547
+   0.8621284185990024
   ],
   [
    "TypeScript",
-   0.10388173779126605
-  ],
-  [
-   "Go",
-   0.04140268817865188
-  ],
-  [
-   "PLpgSQL",
-   0.03139467189315169
+   0.07793993362489061
   ],
   [
    "C",
-   0.015747698633911143
+   0.017531289839569534
   ],
   [
    "JavaScript",
-   0.010848888487988047
+   0.01168074843207345
+  ],
+  [
+   "Rust",
+   0.009714855841860479
+  ],
+  [
+   "Go",
+   0.007598409579274015
   ]
  ],
  "prs": [
@@ -1573,7 +1566,7 @@
    "url": "https://github.com/apple/pkl-go/pull/285"
   }
  ],
- "prs_merged": 286,
+ "prs_merged": 144,
  "repos": 58,
  "stars": 5,
  "upstream_total": 39
