@@ -1461,9 +1461,9 @@
    0
   ]
  ],
- "commits_ytd": 922,
+ "commits_ytd": 928,
  "contrib_total": 3782,
- "contributed_to": 31,
+ "contributed_to": 32,
  "created_at": "2024-12-19T05:52:32Z",
  "featured": {
   "Shreesh-Sree/LearnHouse-StJosephs": {
@@ -1538,6 +1538,13 @@
    "url": "https://github.com/golang/go/pull/81613"
   },
   {
+   "created": "2026-12-23T10:26:01Z",
+   "key": "AlgoQX/Chronicle#1",
+   "state": "merged",
+   "title": "Chronicle: evidence-bound remediation and human review",
+   "url": "https://github.com/AlgoQX/Chronicle/pull/1"
+  },
+  {
    "created": "2026-12-05T17:29:48Z",
    "key": "ggml-org/llama.cpp#33822",
    "state": "open",
@@ -1557,17 +1564,10 @@
    "state": "merged",
    "title": "\ud83c\udf31 cmd/clusterctl: remove dead provider-namespace Secret discovery code",
    "url": "https://github.com/kubernetes-sigs/cluster-api/pull/14451"
-  },
-  {
-   "created": "2026-11-03T11:58:50Z",
-   "key": "apple/pkl-go#285",
-   "state": "merged",
-   "title": "Initialize HTTP options before adding headers",
-   "url": "https://github.com/apple/pkl-go/pull/285"
   }
  ],
- "prs_merged": 142,
+ "prs_merged": 143,
  "repos": 53,
  "stars": 5,
- "upstream_total": 39
+ "upstream_total": 40
 }
