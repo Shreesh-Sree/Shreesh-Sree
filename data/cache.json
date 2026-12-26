@@ -1454,15 +1454,15 @@
   ],
   [
    "2026-12-25",
-   29
+   32
   ],
   [
    "2026-12-26",
-   1
+   10
   ]
  ],
- "commits_ytd": 937,
- "contrib_total": 3809,
+ "commits_ytd": 947,
+ "contrib_total": 3821,
  "contributed_to": 32,
  "created_at": "2024-12-19T05:52:32Z",
  "featured": {
@@ -1488,31 +1488,31 @@
    "stars": 25
   }
  },
- "followers": 35,
+ "followers": 36,
  "languages": [
   [
    "TypeScript",
-   0.3973424178883656
+   0.3924388420104067
   ],
   [
    "Python",
-   0.38184833153495984
+   0.37713596712769504
   ],
   [
    "JavaScript",
-   0.07539618721505108
+   0.07446572797316448
   ],
   [
    "Rust",
-   0.06900080970527078
+   0.06933561384465481
   ],
   [
    "Go",
-   0.04963895539275952
+   0.04902636440495464
   ],
   [
-   "HCL",
-   0.008555454318107494
+   "Dart",
+   0.015323739958423227
   ]
  ],
  "prs": [
@@ -1538,36 +1538,36 @@
    "url": "https://github.com/golang/go/pull/81613"
   },
   {
+   "created": "2026-12-26T19:51:57Z",
+   "key": "AlgoQX/nixnetes#2",
+   "state": "open",
+   "title": "Experiment: Nix-pinned rootless Kubernetes bootstrap (not merge-ready)",
+   "url": "https://github.com/AlgoQX/nixnetes/pull/2"
+  },
+  {
+   "created": "2026-12-26T19:37:20Z",
+   "key": "AlgoQX/Chronicle#2",
+   "state": "open",
+   "title": "Level 2: bounded evidence, fail-closed contracts and verified advisory handoff",
+   "url": "https://github.com/AlgoQX/Chronicle/pull/2"
+  },
+  {
+   "created": "2026-12-26T19:25:26Z",
+   "key": "AlgoQX/nixnetes#1",
+   "state": "merged",
+   "title": "docs: adopt Apache License 2.0",
+   "url": "https://github.com/AlgoQX/nixnetes/pull/1"
+  },
+  {
    "created": "2026-12-23T10:26:01Z",
    "key": "AlgoQX/Chronicle#1",
    "state": "merged",
    "title": "Chronicle: evidence-bound remediation and human review",
    "url": "https://github.com/AlgoQX/Chronicle/pull/1"
-  },
-  {
-   "created": "2026-12-05T17:29:48Z",
-   "key": "ggml-org/llama.cpp#33822",
-   "state": "open",
-   "title": "llama : avoid initializing an unused CUDA device during memory fitting",
-   "url": "https://github.com/ggml-org/llama.cpp/pull/33822"
-  },
-  {
-   "created": "2026-11-17T17:53:26Z",
-   "key": "RunanywhereAI/runanywhere-sdks#1331",
-   "state": "merged",
-   "title": "fix(electron): clear stale RAC error details and define populate_error for INT32_MIN",
-   "url": "https://github.com/RunanywhereAI/runanywhere-sdks/pull/1331"
-  },
-  {
-   "created": "2026-11-03T12:15:52Z",
-   "key": "kubernetes-sigs/cluster-api#14451",
-   "state": "merged",
-   "title": "\ud83c\udf31 cmd/clusterctl: remove dead provider-namespace Secret discovery code",
-   "url": "https://github.com/kubernetes-sigs/cluster-api/pull/14451"
   }
  ],
- "prs_merged": 146,
+ "prs_merged": 149,
  "repos": 54,
  "stars": 5,
- "upstream_total": 40
+ "upstream_total": 43
 }
