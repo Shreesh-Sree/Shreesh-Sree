@@ -60,7 +60,7 @@
 </picture>
 
 <!--UPSTREAM:START-->
-<p align="center"><sub><a href="https://github.com/ggml-org/llama.cpp/pull/29143"><code>ggml-org/llama.cpp#29143</code></a> &nbsp;·&nbsp; <a href="https://github.com/interviewstreet/hiring-agent/pull/340"><code>interviewstreet/hiring-agent#340</code></a> &nbsp;·&nbsp; <a href="https://github.com/golang/go/pull/81613"><code>golang/go#81613</code></a> &nbsp;·&nbsp; <a href="https://github.com/AlgoQX/nixnetes/pull/2"><code>AlgoQX/nixnetes#2</code></a> &nbsp;·&nbsp; <a href="https://github.com/AlgoQX/Chronicle/pull/2"><code>AlgoQX/Chronicle#2</code></a> &nbsp;·&nbsp; <a href="https://github.com/AlgoQX/nixnetes/pull/1"><code>AlgoQX/nixnetes#1</code></a> &nbsp;·&nbsp; <a href="https://github.com/AlgoQX/Chronicle/pull/1"><code>AlgoQX/Chronicle#1</code></a></sub></p>
+<p align="center"><sub><a href="https://github.com/ggml-org/llama.cpp/pull/29143"><code>ggml-org/llama.cpp#29143</code></a> &nbsp;·&nbsp; <a href="https://github.com/interviewstreet/hiring-agent/pull/340"><code>interviewstreet/hiring-agent#340</code></a> &nbsp;·&nbsp; <a href="https://github.com/golang/go/pull/81613"><code>golang/go#81613</code></a> &nbsp;·&nbsp; <a href="https://github.com/AlgoQX/nixnetes/pull/18"><code>AlgoQX/nixnetes#18</code></a> &nbsp;·&nbsp; <a href="https://github.com/AlgoQX/nixnetes/pull/17"><code>AlgoQX/nixnetes#17</code></a> &nbsp;·&nbsp; <a href="https://github.com/AlgoQX/nixnetes/pull/16"><code>AlgoQX/nixnetes#16</code></a> &nbsp;·&nbsp; <a href="https://github.com/AlgoQX/nixnetes/pull/15"><code>AlgoQX/nixnetes#15</code></a></sub></p>
 <!--UPSTREAM:END-->
 
 <picture>
@@ -129,5 +129,5 @@
 </details>
 
 <div align="center"><!--SYNC:START-->
-<sub>last sync 2026-12-29 12:48 IST</sub>
+<sub>last sync 2026-12-30 01:35 IST</sub>
 <!--SYNC:END--></div>

@@ -786,7 +786,7 @@
   ],
   [
    "2026-07-14",
-   2
+   1
   ],
   [
    "2026-07-15",
@@ -830,7 +830,7 @@
   ],
   [
    "2026-07-25",
-   1
+   0
   ],
   [
    "2026-07-26",
@@ -1442,7 +1442,7 @@
   ],
   [
    "2026-12-25",
-   101
+   105
   ],
   [
    "2026-12-26",
@@ -1450,7 +1450,7 @@
   ],
   [
    "2026-12-27",
-   65
+   143
   ],
   [
    "2026-12-28",
@@ -1458,11 +1458,11 @@
   ],
   [
    "2026-12-29",
-   44
+   58
   ]
  ],
- "commits_ytd": 977,
- "contrib_total": 5302,
+ "commits_ytd": 1066,
+ "contrib_total": 5396,
  "contributed_to": 33,
  "created_at": "2024-12-19T05:52:32Z",
  "featured": {
@@ -1484,35 +1484,35 @@
    "forks": 13,
    "lang": "Rust",
    "license": "Apache-2.0",
-   "pushed": "2026-12-29T07:01:14Z",
-   "stars": 28
+   "pushed": "2026-12-29T18:03:06Z",
+   "stars": 34
   }
  },
  "followers": 38,
  "languages": [
   [
    "TypeScript",
-   0.3897598458784557
+   0.38966532683614313
   ],
   [
    "Python",
-   0.37473366776380007
+   0.3746427926575677
   ],
   [
    "JavaScript",
-   0.07395738533261174
+   0.07393945023409532
   ],
   [
    "Rust",
-   0.06933356059618898
+   0.06955925265116861
   ],
   [
    "Go",
-   0.04936084723482792
+   0.049348876940664206
   ],
   [
    "Dart",
-   0.02073300093395976
+   0.020727973059966927
   ]
  ],
  "prs": [
@@ -1538,36 +1538,36 @@
    "url": "https://github.com/golang/go/pull/81613"
   },
   {
-   "created": "2026-12-26T19:51:57Z",
-   "key": "AlgoQX/nixnetes#2",
-   "state": "open",
-   "title": "Experiment: Nix-pinned rootless Kubernetes bootstrap (not merge-ready)",
-   "url": "https://github.com/AlgoQX/nixnetes/pull/2"
-  },
-  {
-   "created": "2026-12-26T19:37:20Z",
-   "key": "AlgoQX/Chronicle#2",
-   "state": "open",
-   "title": "Level 2: verified evidence, advisory handoff and final contest documentation",
-   "url": "https://github.com/AlgoQX/Chronicle/pull/2"
-  },
-  {
-   "created": "2026-12-26T19:25:26Z",
-   "key": "AlgoQX/nixnetes#1",
+   "created": "2026-12-29T19:35:55Z",
+   "key": "AlgoQX/nixnetes#18",
    "state": "merged",
-   "title": "docs: adopt Apache License 2.0",
-   "url": "https://github.com/AlgoQX/nixnetes/pull/1"
+   "title": "docs: sync CLI reference prefix update to main",
+   "url": "https://github.com/AlgoQX/nixnetes/pull/18"
   },
   {
-   "created": "2026-12-23T10:26:01Z",
-   "key": "AlgoQX/Chronicle#1",
+   "created": "2026-12-29T19:35:48Z",
+   "key": "AlgoQX/nixnetes#17",
    "state": "merged",
-   "title": "Chronicle: evidence-bound remediation and human review",
-   "url": "https://github.com/AlgoQX/Chronicle/pull/1"
+   "title": "docs: prefix CLI reference commands with nixnetes",
+   "url": "https://github.com/AlgoQX/nixnetes/pull/17"
+  },
+  {
+   "created": "2026-12-29T19:35:11Z",
+   "key": "AlgoQX/nixnetes#16",
+   "state": "merged",
+   "title": "docs: sync README acknowledgments to main",
+   "url": "https://github.com/AlgoQX/nixnetes/pull/16"
+  },
+  {
+   "created": "2026-12-29T19:35:04Z",
+   "key": "AlgoQX/nixnetes#15",
+   "state": "merged",
+   "title": "docs: add GoDisai and Kaniyam Foundation acknowledgment",
+   "url": "https://github.com/AlgoQX/nixnetes/pull/15"
   }
  ],
- "prs_merged": 155,
+ "prs_merged": 174,
  "repos": 54,
  "stars": 5,
- "upstream_total": 43
+ "upstream_total": 58
 }
