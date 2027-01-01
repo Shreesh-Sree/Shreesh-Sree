@@ -60,7 +60,7 @@
 </picture>
 
 <!--UPSTREAM:START-->
-<p align="center"><sub><a href="https://github.com/ggml-org/llama.cpp/pull/29143"><code>ggml-org/llama.cpp#29143</code></a> &nbsp;·&nbsp; <a href="https://github.com/interviewstreet/hiring-agent/pull/340"><code>interviewstreet/hiring-agent#340</code></a> &nbsp;·&nbsp; <a href="https://github.com/golang/go/pull/81613"><code>golang/go#81613</code></a> &nbsp;·&nbsp; <a href="https://github.com/godisai-in/kube-quickstart-nix/pull/17"><code>godisai-in/kube-quickstart-nix#17</code></a> &nbsp;·&nbsp; <a href="https://github.com/godisai-in/kube-quickstart-nix/pull/16"><code>godisai-in/kube-quickstart-nix#16</code></a> &nbsp;·&nbsp; <a href="https://github.com/godisai-in/kube-quickstart-nix/pull/15"><code>godisai-in/kube-quickstart-nix#15</code></a> &nbsp;·&nbsp; <a href="https://github.com/godisai-in/kube-quickstart-nix/pull/14"><code>godisai-in/kube-quickstart-nix#14</code></a></sub></p>
+<p align="center"><sub><a href="https://github.com/ggml-org/llama.cpp/pull/29143"><code>ggml-org/llama.cpp#29143</code></a> &nbsp;·&nbsp; <a href="https://github.com/interviewstreet/hiring-agent/pull/340"><code>interviewstreet/hiring-agent#340</code></a> &nbsp;·&nbsp; <a href="https://github.com/golang/go/pull/81613"><code>golang/go#81613</code></a> &nbsp;·&nbsp; <a href="https://github.com/volcano-sh/volcano/pull/6744"><code>volcano-sh/volcano#6744</code></a> &nbsp;·&nbsp; <a href="https://github.com/godisai-in/kube-quickstart-nix/pull/17"><code>godisai-in/kube-quickstart-nix#17</code></a> &nbsp;·&nbsp; <a href="https://github.com/godisai-in/kube-quickstart-nix/pull/16"><code>godisai-in/kube-quickstart-nix#16</code></a> &nbsp;·&nbsp; <a href="https://github.com/godisai-in/kube-quickstart-nix/pull/15"><code>godisai-in/kube-quickstart-nix#15</code></a></sub></p>
 <!--UPSTREAM:END-->
 
 <picture>
@@ -129,5 +129,5 @@
 </details>
 
 <div align="center"><!--SYNC:START-->
-<sub>last sync 2027-01-01 12:36 IST</sub>
+<sub>last sync 2027-01-02 01:27 IST</sub>
 <!--SYNC:END--></div>
